@@ -1,0 +1,52 @@
+{
+  "name": "agente-orquestador-flujo-desarrollo",
+  "version": "1.0.0",
+  "description": "Sistema automatizado de flujo de desarrollo con MCP y DeepWiki",
+  "main": "src/flujo-desarrollo/ejecutar-flujo.js",
+  "scripts": {
+    "flujo:ejemplo": "node src/flujo-desarrollo/ejecutar-flujo.js --ejemplo",
+    "flujo:personalizado": "node src/flujo-desarrollo/ejecutar-flujo.js --personalizado",
+    "demo:mcp": "node src/demo/demo-mcp-integration.js",
+    "demo:mcp:especifico": "node src/demo/demo-mcp-integration.js --especifico",
+    "ai:auto": "node src/ai/ejecutar-flujo-ia.js --auto",
+    "ai:interactivo": "node src/ai/ejecutar-flujo-ia.js --interactivo",
+    "ai:proyecto": "node src/ai/ejecutar-flujo-ia.js --proyecto",
+    "ai:comparar": "node src/ai/ejecutar-flujo-ia.js --comparar",
+    "chat": "node src/ai/chat-interactivo.js",
+    "crear": "node src/ai/generador-proyecto-conversacional.js",
+    "start": "node src/ai/sistema-unificado.js",
+    "evaluar": "node src/ai/agente-evaluador.js",
+    "menu": "node src/ai/sistema-unificado.js",
+    "test": "jest",
+    "dev": "node src/flujo-desarrollo/ejecutar-flujo.js --personalizado"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.3.23",
+    "@upstash/context7-mcp": "^1.0.14",
+    "ai": "^4.3.19",
+    "axios": "^1.11.0",
+    "axios-cookiejar-support": "^6.0.3",
+    "dotenv": "^16.5.0",
+    "helmet": "^8.1.0",
+    "puppeteer": "^24.12.1",
+    "remove-markdown": "^0.6.2",
+    "tough-cookie": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "cypress": "^14.5.3",
+    "jest": "^30.0.3",
+    "jest-environment-jsdom": "^30.0.5",
+    "ts-jest": "^29.4.0",
+    "vite-plugin-pwa": "^1.0.2"
+  },
+  "keywords": [
+    "mcp",
+    "deepwiki",
+    "context7",
+    "flujo-desarrollo",
+    "automatizacion"
+  ],
+  "author": "Agente Orquestador",
+  "license": "MIT"
+}
